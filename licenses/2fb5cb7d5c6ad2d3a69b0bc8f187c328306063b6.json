@@ -1,0 +1,13 @@
+{
+ "payload": {
+  "version": 1,
+  "product": "td.network.visualizer",
+  "machine": "5228-23A4-67DE-5A49-4454-6766-EF5E-3C0D",
+  "customer": "Hoàng Dũng - ADM",
+  "plan": "forever",
+  "issued": 1795950171,
+  "expires": null,
+  "id": "f6739538-4967-468d-982c-194ada4a27fd"
+ },
+ "signature": "Kbk685p9aM/v22p9gI6/cVvmkL1xrEOaz22wefyYaFkFTq+EZ4CL7cgHc9SZ99oZuWUDxEiX6I/SDlPANKKVBQ=="
+}
