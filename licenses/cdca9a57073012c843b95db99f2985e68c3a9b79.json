@@ -1,0 +1,13 @@
+{
+ "payload": {
+  "version": 1,
+  "product": "td.network.visualizer",
+  "machine": "DAC2-7E25-8986-809F-3E2D-AAF2-7FE1-3FBA",
+  "customer": "HoàngNhủ-Studio",
+  "plan": "forever",
+  "issued": 1796035162,
+  "expires": null,
+  "id": "95bd3103-3e01-4f14-8606-1f2cde6b3d11"
+ },
+ "signature": "YouFGXD4oTaTrizy4tB8v9PjLzzrSzZhZuO793peFd+k4T8Ij8ys9CrFV5bncYC/e0K0mer/2HUnIQlsyIbdDg=="
+}
