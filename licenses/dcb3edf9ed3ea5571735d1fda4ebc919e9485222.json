@@ -1,0 +1,13 @@
+{
+ "payload": {
+  "version": 1,
+  "product": "td.network.visualizer",
+  "machine": "2704-9535-7CE1-03CD-F7D5-F6CD-84B3-C5C7",
+  "customer": "Nguyễn Anh Tuấn",
+  "plan": "forever",
+  "issued": 1796800000,
+  "expires": null,
+  "id": "d2e0e31b-3fb8-410f-9bf2-91e210253979"
+ },
+ "signature": "fkzKaM06dfhJQeQnIjkjd5MKtn2fMLLtHOgjlCGzqJxdfvPpAnJcCk+H4U2SkC+EqtbMUoAG8U5lBFQQvl80Cw=="
+}
