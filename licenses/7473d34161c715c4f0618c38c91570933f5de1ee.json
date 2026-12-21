@@ -2,9 +2,12 @@
  "payload": {
   "version": 1,
   "product": "td.network.visualizer",
-  "type": "revoke",
   "machine": "4333-0053-0B1A-5860-0212-8FB8-4720-9F48",
-  "issued": 1797847985
+  "customer": "Vĩnh Phúc",
+  "plan": "3m",
+  "issued": 1797848034,
+  "expires": 1805624034,
+  "id": "bcd61ca6-f71e-45bb-8fe4-6c9130357546"
  },
- "signature": "F8HUaGeper4RubFDqP3sxT8l43hRZHsqxsfWaX6DQ7YzV6WIYZoEhqgNurLWrivJWGuFxqYoAhYjLJOZ+mb+Cw=="
+ "signature": "nz1Chw/kIb7AyeFJydhxE2PTYsS5yNdMp2kf1bS29MyV2/QF1+qJwCSJk0aRkJRjLAFMKUx+JKRlZj2OjoiRDQ=="
 }
