@@ -1,0 +1,13 @@
+{
+ "payload": {
+  "version": 1,
+  "product": "td.network.visualizer",
+  "machine": "C166-026C-8BF5-6DB8-76A2-A24A-D7C3-C690",
+  "customer": "Quang Huy i10",
+  "plan": "1y",
+  "issued": 1798025240,
+  "expires": 1829561240,
+  "id": "e3c413f2-67d1-4b70-aff4-a3862f835c8e"
+ },
+ "signature": "DcD2Rv461VqPGcIV62j8BZ+ddOA/YMHozIZDmJkFXJx9NbC3qS/nZ5KqhIlSUX7BJ2nzwIofw0kUAhaYnPtVDA=="
+}
