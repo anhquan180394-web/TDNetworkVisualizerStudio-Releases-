@@ -1,0 +1,13 @@
+{
+ "payload": {
+  "version": 1,
+  "product": "td.network.visualizer",
+  "machine": "EC56-83FE-D6F2-1723-89AB-F8CA-2FC0-65C1",
+  "customer": "Văn Sỹ",
+  "plan": "1y",
+  "issued": 1798024296,
+  "expires": 1829560296,
+  "id": "e330914b-9a57-47f6-96ae-35dd18938d4b"
+ },
+ "signature": "3Ohs5twHL+4K+x5s1huDGbATK2wNODsAaOHAtyxtgjrlwSgpxFP7hAkAkoCvjQ1Gjypnt1chmcIoVXMTLN+7CQ=="
+}
