@@ -1,0 +1,13 @@
+{
+ "payload": {
+  "version": 1,
+  "product": "td.network.visualizer",
+  "machine": "AE3C-EF9E-FE5F-CCF6-1BD7-A9AD-CD3B-8226",
+  "customer": "Hà Cát Tiến Dũng",
+  "plan": "forever",
+  "issued": 1798018968,
+  "expires": null,
+  "id": "8f8f0601-6eaa-407f-afc6-23edca77eafc"
+ },
+ "signature": "8np7wukgYfXR4z2ZOM7YPgjDjEq4H3dzLFQJiCGb8SPC1VtbgOrucRKyDQYwPvlGWSdOTrDMag7mWbpAbO4QAw=="
+}
